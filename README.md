@@ -39,3 +39,7 @@ If macOS blocks the change, allow Unquarantine in **System Settings > Privacy & 
 - `build.sh`: builds and ad hoc signs `Unquarantine.app`
 
 Built and tested on macOS 26.
+
+## License
+
+[MIT](LICENSE)
