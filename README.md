@@ -12,7 +12,7 @@ It then confirms the result and quits. Double-click it to choose apps from a lis
 
 ## Install
 
-Download the zip from the [latest release](https://github.com/panch076/unquarantine/releases/latest), unzip it, and move `Unquarantine.app` to Applications. On Apple silicon it needs macOS 26.7 or later.
+Download the DMG from the [latest release](https://github.com/panch076/unquarantine/releases/latest), open it, and drag Unquarantine to Applications. On Apple silicon it needs macOS 26.7 or later.
 
 The app is not notarized by Apple, so macOS blocks it the first time. Try to open it once, then go to **System Settings > Privacy & Security** and click **Open Anyway**.
 
